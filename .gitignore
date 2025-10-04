@@ -1,0 +1,111 @@
+<<<<<<< HEAD
+# Dependencies
+node_modules/
+
+# Keep lockfile for reproducible installs
+# (do NOT ignore package-lock.json)
+
+# Logs
+=======
+# ----------------------------
+# Node dependencies & lockfiles
+# ----------------------------
+node_modules/
+
+# Keep lockfile for reproducible installs
+# DO NOT ignore package-lock.json
+
+# ----------------------------
+# Logs
+# ----------------------------
+>>>>>>> d3a71a0 (Initial commit: DentalBuddy template)
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+<<<<<<< HEAD
+# Runtime data
+=======
+# ----------------------------
+# Runtime data
+# ----------------------------
+>>>>>>> d3a71a0 (Initial commit: DentalBuddy template)
+pids
+*.pid
+*.seed
+*.pid.lock
+
+<<<<<<< HEAD
+# Environment files (keep .env out of Git; commit .env.example)
+.env
+.env.local
+.env.*.local
+
+# SQLite / DB files (each client has their own local DB)
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Local storage/media (client-specific)
+=======
+# ----------------------------
+# Environment files
+# ----------------------------
+# Ignore all real .env files, but keep .env.example for template use
+.env
+.env.local
+.env.*.local
+Backend/DB-Backend/.env
+
+# ----------------------------
+# SQLite / DB files
+# ----------------------------
+# Each client has their own DB, so never commit them
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# ----------------------------
+# Local storage/media
+# ----------------------------
+>>>>>>> d3a71a0 (Initial commit: DentalBuddy template)
+uploads/
+media/
+storage/
+
+<<<<<<< HEAD
+# Build output
+=======
+# ----------------------------
+# Build output
+# ----------------------------
+>>>>>>> d3a71a0 (Initial commit: DentalBuddy template)
+dist/
+build/
+release/
+
+<<<<<<< HEAD
+# Coverage
+coverage/
+
+# IDE/OS
+=======
+# ----------------------------
+# Coverage reports
+# ----------------------------
+coverage/
+
+# ----------------------------
+# IDE / OS junk files
+# ----------------------------
+>>>>>>> d3a71a0 (Initial commit: DentalBuddy template)
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

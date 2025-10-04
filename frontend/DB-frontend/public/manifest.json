@@ -1,0 +1,21 @@
+{
+  "short_name": "DentalBuddy",
+  "name": "DentalBuddy – Dental Clinic Software",
+  "description": "All-in-one dental practice management: patients, appointments, billing, inventory, lab, analytics.",
+  "icons": [
+    {
+      "src": "logo192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2"
+}
